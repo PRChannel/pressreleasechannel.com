@@ -4,7 +4,7 @@ seo_title: "China Guest Posts & Press Release Backlinks — What You Actually Ge
 url_slug: china-guest-post-press-release-backlinks
 permalink: /china-media-guide/china-guest-post-press-release-backlinks/
 description: "How guest posting and backlink acquisition through Chinese media actually works: link attributes, indexability, what vendors mean by 'high-authority China backlinks', and the checks that separate real placements from dead weight."
-date: 2026-12-04 21:20:00 +0800
+date: 2026-12-04 10:20:00 +0800
 author: Yang Xiaole
 category: Press Release Distribution
 hub: search-ai-visibility

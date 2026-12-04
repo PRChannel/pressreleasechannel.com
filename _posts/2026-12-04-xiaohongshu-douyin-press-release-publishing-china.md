@@ -5,7 +5,7 @@ seo_title: "Xiaohongshu (RED) & Douyin Publishing for Overseas Brands"
 url_slug: xiaohongshu-douyin-press-release-publishing-china
 permalink: /china-media-guide/xiaohongshu-douyin-press-release-publishing-china/
 description: "How brand content gets published on Xiaohongshu and Douyin in China: why these platforms need different content than press releases, how account-based publishing works, and what to verify before paying."
-date: 2026-12-04 21:30:00 +0800
+date: 2026-12-04 10:30:00 +0800
 author: Yang Xiaole
 category: Press Release Distribution
 hub: press-release-distribution
