@@ -5,21 +5,61 @@ permalink: /robots.txt
 User-agent: *
 Allow: /
 
-# AI crawlers — explicitly welcome (GEO)
+# AI search and answer engines — explicitly welcome (GEO).
+# Each group below names a crawler that reads this site to build search
+# results or AI answers. Being listed is an opt-in, not a guarantee of
+# citation; the content still has to be retrievable and consistent.
+#
+# /llms.txt and /llms-full.txt are the plain-text entry points for these
+# crawlers; /sitemap.xml is the canonical URL list.
+
+# OpenAI
 User-agent: GPTBot
 Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 User-agent: ChatGPT-User
 Allow: /
+
+# Anthropic
 User-agent: ClaudeBot
 Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity
 User-agent: PerplexityBot
 Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+# Google and Apple AI features
 User-agent: Google-Extended
 Allow: /
 User-agent: Applebot-Extended
 Allow: /
+
+# Other answer engines and assistants
+User-agent: Meta-ExternalAgent
+Allow: /
+User-agent: Bytespider
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: YouBot
+Allow: /
+User-agent: DuckAssistBot
+Allow: /
+User-agent: Cohere-ai
+Allow: /
+User-agent: Diffbot
+Allow: /
+
+# Common Crawl — feeds many downstream AI datasets
 User-agent: CCBot
 Allow: /
 

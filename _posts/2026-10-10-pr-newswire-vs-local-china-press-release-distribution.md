@@ -16,7 +16,6 @@ tags:
   - Press Release Distribution
   - China Media
   - Global Newswire
-image: ""
 faq:
   - q: "What is the difference between using PR Newswire-style global distribution and a local China press release service?"
     a: "Global newswires sell access to a distribution infrastructure built for scale and syndication, while the common China model is media-by-media placement where each outlet has its own price, editorial requirements, page type, and support conditions. The article frames the key distinction as distribution infrastructure versus individual media placement."

@@ -97,3 +97,5 @@ Then look at what is *not* there. If your published URLs do not surface, the pro
 Diagnosing which stage has broken is more useful than chasing the word "visibility" as if it were one thing.
 
 The goal is not a guarantee. It is a clear view of what happened, stage by stage, so you can make a decision based on evidence rather than a screenshot.
+
+Related reading: [publication, indexing and AI visibility are different outcomes](/china-media-guide/does-press-release-distribution-help-google-or-ai-visibility/) breaks the pipeline into stages, and [why 200 media pickups may not mean 200 editorial placements](/china-media-guide/why-200-media-pickups-may-not-mean-200-editorial-placements/) covers why volume does not build consensus.

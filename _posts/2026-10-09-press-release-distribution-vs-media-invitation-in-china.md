@@ -143,3 +143,5 @@ Ask:
 If most answers are yes, media invitation may be worthwhile.
 
 If most are no, a well-prepared press release may be the more efficient choice.
+
+Related reading: [how to choose a press release distribution service in China](/china-media-guide/how-to-choose-a-press-release-distribution-service-in-china/) covers the distribution side of this decision, and [what international PR teams often misunderstand about Chinese media](/china-media-guide/what-international-pr-teams-often-misunderstand-about-chinese-media/) adds context on attendance expectations.

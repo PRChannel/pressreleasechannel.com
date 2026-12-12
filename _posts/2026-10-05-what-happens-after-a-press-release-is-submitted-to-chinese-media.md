@@ -155,3 +155,5 @@ It is better understood as:
 > submission → review → possible revision → acceptance or rejection → publication → verification
 
 When overseas companies understand these stages, press release distribution becomes easier to evaluate and manage.
+
+Related reading: [does press release distribution in China guarantee publication](/china-media-guide/does-press-release-distribution-in-china-guarantee-publication/) explains why rejection is a normal outcome, and [what a China media coverage report should actually show](/china-media-guide/what-a-china-media-coverage-report-should-actually-show/) covers what to keep from each stage.

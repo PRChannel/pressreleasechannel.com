@@ -3,6 +3,8 @@ layout: default
 title: Search Guides & Articles
 description: Search PR Channel's China Media Guide and articles by title, topic, description or article text.
 permalink: /search/
+robots: noindex,follow
+sitemap: false
 ---
 <section class="page-hero search-hero">
   <div class="container">

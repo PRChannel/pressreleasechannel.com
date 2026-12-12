@@ -16,7 +16,6 @@ tags:
   - China Daily
   - China Media
   - Press Release Distribution
-image: ""
 faq:
   - q: "Can a foreign company get a press release published on Xinhua or People's Daily?"
     a: "Direct editorial coverage in Xinhua's or People's Daily's own reporting is reserved for genuinely newsworthy stories their editors choose. What vendors commonly sell under those brand names is usually one of three other things: a syndicated or regional channel page, a post on a content-account platform operated under the media group, or an aggregator listing. Each has different editorial value, and the buyer should ask which one is actually being offered."

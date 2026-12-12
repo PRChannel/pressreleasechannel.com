@@ -173,3 +173,5 @@ Before choosing a China press release distribution provider, ask:
 The best provider is not necessarily the one with the largest media list.
 
 For many overseas companies, the more useful provider is the one that makes the distribution process understandable before the money is paid.
+
+Related reading: [PR Newswire vs local China press release distribution](/china-media-guide/pr-newswire-vs-local-china-press-release-distribution/) compares the two models, and [China PR agency vs distribution service](/china-media-guide/china-pr-agency-vs-distribution-service/) explains where the two roles differ.

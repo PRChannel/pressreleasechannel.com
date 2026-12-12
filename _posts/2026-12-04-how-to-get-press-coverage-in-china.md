@@ -16,7 +16,6 @@ tags:
   - Earned Media
   - Press Release Distribution
   - Media Relations
-image: ""
 faq:
   - q: "What is the fastest way to get press coverage in China?"
     a: "For most overseas companies, paid press release distribution is the fastest and most predictable path: a release is typically published within days through channels that accept commercial content. Earned editorial coverage — a reporter choosing to write about you — takes longer, depends on genuine news value, and cannot be purchased in advance."

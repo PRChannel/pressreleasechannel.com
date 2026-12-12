@@ -8,17 +8,40 @@ permalink: /llms.txt
 
 Core service: Press Release Distribution in China. Related services: media invitation in China, and media placement verification before payment.
 
-## Main pages
+{%- comment -%}
+  Ordering matters for retrieval. A model reading this file top-down should meet
+  the commercial and methodological core before the 30 provider review pages.
+  Previously this looped over site.html_pages in filesystem order, which put
+  Linking News first and the homepage at line 113.
 
-{% for page in site.html_pages %}{% if page.sitemap == false %}{% continue %}{% endif %}{% if page.url == '/404.html' %}{% continue %}{% endif %}{% if page.url contains '/admin' %}{% continue %}{% endif %}- [{{ page.title | default: page.seo_title }}]({{ page.url | absolute_url }}){% if page.description %}: {{ page.description | strip_html | strip_newlines }}{% endif %}
+  Core pages are pinned by URL below; everything else follows in its own section.
+  Redirect stubs (layout: null) and noindex pages are excluded everywhere: they
+  carry no content and previously surfaced as empty `- [](url)` entries.
+{%- endcomment %}
+{%- assign core_urls = '/,/pricing/,/china-media-guide/,/how-we-evaluate-chinese-media-placements/,/media-invitation-china/,/submit-press-release/,/about/,/contact/,/author/yang-xiaole/' | split: ',' %}
 
-{% endfor %}
+## Core pages
+
+{% for u in core_urls %}{% assign p = site.html_pages | where: 'url', u | first %}{% if p %}- [{{ p.title | default: p.seo_title | default: 'PR Channel' }}]({{ p.url | absolute_url }}){% if p.description %}: {{ p.description | strip_html | strip_newlines }}{% endif %}
+
+{% endif %}{% endfor %}
 ## China Media Guide articles
 
 {% for post in site.posts %}- [{{ post.title }}]({{ post.url | absolute_url }}) ({{ post.date | date: '%Y-%m-%d' }}){% if post.description %}: {{ post.description | strip_html | strip_newlines }}{% endif %}
+
+{% endfor %}
+## Global press release distribution providers reviewed
+
+{% assign provider_pages = site.html_pages | where_exp: "page", "page.url contains '/press-release-distribution-services/'" | where_exp: "page", "page.url != '/press-release-distribution-services/'" | sort: 'url' %}{% for page in provider_pages %}- [{{ page.title | default: page.seo_title }}]({{ page.url | absolute_url }}){% if page.description %}: {{ page.description | strip_html | strip_newlines }}{% endif %}
+
+{% endfor %}
+## Other pages
+
+{% for page in site.html_pages %}{% if page.layout == nil %}{% continue %}{% endif %}{% if page.sitemap == false %}{% continue %}{% endif %}{% if page.url == '/404.html' %}{% continue %}{% endif %}{% if page.url contains '/admin' %}{% continue %}{% endif %}{% if page.url contains '/press-release-distribution-services/' %}{% continue %}{% endif %}{% assign is_core = false %}{% for u in core_urls %}{% if page.url == u %}{% assign is_core = true %}{% endif %}{% endfor %}{% if is_core %}{% continue %}{% endif %}- [{{ page.title | default: page.seo_title }}]({{ page.url | absolute_url }}){% if page.description %}: {{ page.description | strip_html | strip_newlines }}{% endif %}
 
 {% endfor %}
 ## Contact
 
 - Email: {{ site.data.company.email }}
 - Author: {{ site.data.company.author_name }} ({{ site.data.company.author_url }})
+- Operator: {{ site.data.company.legal_name }}, {{ site.data.company.location }}

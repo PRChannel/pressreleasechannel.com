@@ -10,9 +10,24 @@
 {% if page.url == '/' or has_brand or title_len > 45 %}{% assign full_title = page_title %}{% else %}{% assign full_title = page_title | append: ' | PR Channel' %}{% endif %}
 {% assign page_desc = page.description | default: site.description %}
 {% assign canonical = page.canonical | default: page.url | absolute_url %}
+{%- comment -%}
+  Social image resolution. `resolve-content-image.html` prefers the page's own
+  `image`, then falls back to the first <img> in the rendered body. A front
+  matter value of `image: ""` is an empty string, which is truthy in Liquid, so
+  it silently suppressed the site-wide default and left the page with no
+  og:image at all. Treat a blank value as absent.
+{%- endcomment -%}
 {% capture resolved_social_image %}{% include resolve-content-image.html item=page %}{% endcapture %}
 {% assign resolved_social_image = resolved_social_image | strip %}
-{% if resolved_social_image == '' and page.image %}{% assign resolved_social_image = page.image %}{% endif %}
+{% if resolved_social_image == '' and page.image and page.image != '' %}{% assign resolved_social_image = page.image %}{% endif %}
+{% if resolved_social_image == '' %}{% assign resolved_social_image = '/assets/img/og-default.png' %}{% endif %}
+{%- comment -%}
+  Pages can opt out of indexing with `robots: noindex` in front matter — used by
+  the search page, which has no standalone search value. A page that is noindex
+  must also stay out of sitemap.xml; the sitemap template filters on
+  `page.sitemap != false`, so noindex pages set both.
+{%- endcomment -%}
+{% assign robots_directive = page.robots | default: 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1' %}
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,7 +36,7 @@
   <link rel="canonical" href="{{ canonical }}">
   {% if page.hreflang %}{% for alt in page.hreflang %}<link rel="alternate" hreflang="{{ alt.lang }}" href="{{ alt.url }}">
   {% endfor %}{% endif %}
-  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="robots" content="{{ robots_directive }}">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:title" content="{{ full_title | escape }}">
   <meta property="og:description" content="{{ page_desc | strip_html | strip_newlines | escape }}">

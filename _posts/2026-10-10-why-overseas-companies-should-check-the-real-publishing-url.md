@@ -87,3 +87,5 @@ For China press release distribution, the real publishing URL is one of the most
 It answers a simple but essential question: **Where was this actually published?**
 
 PR Channel emphasizes public URLs and page-level verification because media names alone do not always provide enough information.
+
+Related reading: [how to verify a Chinese media placement before you pay](/china-media-guide/how-to-verify-a-chinese-media-placement-before-you-pay/) turns the URL check into a pre-payment checklist, and [what a China media coverage report should actually show](/china-media-guide/what-a-china-media-coverage-report-should-actually-show/) covers how URLs should appear in reporting.

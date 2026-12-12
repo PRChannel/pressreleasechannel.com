@@ -145,3 +145,5 @@ Those systems make independent decisions.
 A more realistic goal is to build a clearer, more consistent and more verifiable public information environment.
 
 Press release distribution can be one part of that environment, especially when the announcement contains real facts that are relevant to the company's long-term public identity.
+
+Related reading: [why one press release won't get you an AI citation](/china-media-guide/ai-citation-requires-consensus-not-publication/) explains why consensus rather than volume drives citation, and [why 200 media pickups may not mean 200 editorial placements](/china-media-guide/why-200-media-pickups-may-not-mean-200-editorial-placements/) covers the counting problem upstream of it.

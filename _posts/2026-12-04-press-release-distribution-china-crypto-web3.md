@@ -15,7 +15,6 @@ tags:
   - Blockchain
   - China Media
   - Press Release Distribution
-image: ""
 faq:
   - q: "Can crypto and Web3 projects get press releases published in Chinese media?"
     a: "Partially, and the distinction matters. Blockchain technology, infrastructure and enterprise applications are publishable topics in many Chinese business and tech media. But mainland China prohibits crypto trading, token issuance and exchange business, so releases promoting trading, tokens or exchange services face rejection or removal, and the surrounding environment is compliance-sensitive in ways other industries are not."

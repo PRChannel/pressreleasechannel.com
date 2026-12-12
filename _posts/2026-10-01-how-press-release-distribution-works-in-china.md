@@ -137,3 +137,5 @@ A reasonable press release distribution workflow in China is:
 The process works best when the company understands what is being published, where it is being published and what the placement can realistically achieve.
 
 Press release distribution is useful when there is real company news that needs public, verifiable media exposure. It is less useful when the objective is simply to accumulate media logos or page counts without considering relevance.
+
+Related reading: [how much press release distribution in China costs](/china-media-guide/how-much-does-press-release-distribution-in-china-cost/) explains what sits behind a quote, and [how to verify a Chinese media placement before you pay](/china-media-guide/how-to-verify-a-chinese-media-placement-before-you-pay/) covers the checks that follow publication.

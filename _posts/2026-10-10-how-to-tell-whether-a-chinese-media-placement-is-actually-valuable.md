@@ -106,3 +106,5 @@ Ask:
 The value of a Chinese media placement does not come from the media name alone. It comes from the combination of relevance, page type, accessibility, verifiability and campaign fit.
 
 PR Channel uses this approach when reviewing Chinese media placements for overseas companies.
+
+Related reading: [main website, content account or recommendation page](/china-media-guide/main-website-content-account-or-recommendation-page/) breaks down the page types behind a brand name, and [why overseas companies should check the real publishing URL](/china-media-guide/why-overseas-companies-should-check-the-real-publishing-url/) covers the verification step.

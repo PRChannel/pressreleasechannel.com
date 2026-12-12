@@ -93,3 +93,5 @@ Most misunderstandings happen because the buyer applies a familiar global framew
 The solution is not to abandon global communications standards. It is to add enough local context to make those standards useful in China.
 
 PR Channel works with this principle: explain the actual media environment, verify the real pages and avoid treating all Chinese placements as equivalent.
+
+Related reading: [main website, content account or recommendation page](/china-media-guide/main-website-content-account-or-recommendation-page/) covers the publishing layers behind a media name, and [two Sina placements, two different products](/china-media-guide/two-sina-placements-two-different-products/) shows the same distinction on a single brand.

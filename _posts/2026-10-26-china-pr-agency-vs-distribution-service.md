@@ -15,7 +15,6 @@ tags:
   - Press Release Distribution
   - China Media
   - PR Partner
-image: ""
 faq:
   - q: "What is the difference between a China PR agency and a China press release distribution service?"
     a: "A China PR agency sells ongoing communications work — strategy, messaging, media relations and campaign management across markets. A distribution service sells a defined product: placing a press release on Chinese media and delivering verifiable publishing URLs. Many announcements need the second, not the first."

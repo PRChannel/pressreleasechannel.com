@@ -3,6 +3,7 @@ layout: default
 title: "About PR Channel: China Press Release Distribution"
 description: "PR Channel is a China-based media communications service run by Jingmen Anmao Network Technology Co., Ltd., focused on press release distribution in China."
 permalink: /about/
+last_modified_at: 2026-11-13
 ---
 
 <section class="page-hero">

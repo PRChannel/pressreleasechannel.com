@@ -16,7 +16,6 @@ tags:
   - Press Release Distribution
   - China Media
   - Social Media Publishing
-image: ""
 faq:
   - q: "Can a press release be published on WeChat and Weibo in China?"
     a: "Yes, but not through a newsroom submission process. WeChat publishing usually means an article on an official account (公众号), and Weibo publishing usually means posts from verified accounts. Both are account-based publishing models, so the account that publishes the content determines its credibility, reach and permanence."

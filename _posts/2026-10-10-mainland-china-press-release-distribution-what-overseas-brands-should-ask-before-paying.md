@@ -90,3 +90,5 @@ The biggest risk in Mainland China press release distribution is not always choo
 A transparent provider should make the media, page types, URLs, editorial process and support boundaries easier to understand.
 
 PR Channel focuses on making those details clearer for overseas brands buying China media distribution.
+
+Related reading: [what you are actually paying for when you buy China press release distribution](/china-media-guide/what-are-you-actually-paying-for-when-you-buy-china-press-release-distribution/) breaks the invoice into components, and [fake media placement and media list scams in China](/china-media-guide/fake-media-placement-china-media-list-scams/) covers the dishonest end of the market.

@@ -140,3 +140,5 @@ Ask:
 Clear answers to these questions make the service easier to evaluate.
 
 The absence of a publication guarantee is not necessarily a weakness. In many cases, it reflects the fact that independent media retain editorial control.
+
+Related reading: [publication, indexing and AI visibility are different outcomes](/china-media-guide/does-press-release-distribution-help-google-or-ai-visibility/) separates the stages after publication, and [China press release support periods](/china-media-guide/china-press-release-support-periods/) covers what happens when a published page later goes offline.

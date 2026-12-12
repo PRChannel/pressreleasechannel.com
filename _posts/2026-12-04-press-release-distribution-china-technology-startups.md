@@ -16,7 +16,6 @@ tags:
   - Press Release Distribution
   - China Media
   - Tech Media
-image: ""
 faq:
   - q: "Which Chinese media matter for a technology or startup announcement?"
     a: "Three layers, in different ways: national business and news portals that carry company announcements across industries; technology-focused portals and vertical channels with startup and IT readerships; and ecosystem platforms such as content accounts and community sites where Chinese tech audiences actually discuss products. A credible tech distribution plan mixes all three rather than chasing only the biggest brand names."

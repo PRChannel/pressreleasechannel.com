@@ -15,7 +15,6 @@ tags:
   - China Media
   - SEO
   - Press Release Distribution
-image: ""
 faq:
   - q: "Do press release placements in Chinese media give you backlinks?"
     a: "Some do, some do not, and the details decide the value. Many Chinese portals publish releases without links at all; some include links, and those links may be marked nofollow or rendered by scripts rather than as plain anchor tags. A buyer who wants links should ask, per target URL: does the published page include a link to my site, is it dofollow, and does the page get indexed by Baidu or Google?"

@@ -16,7 +16,6 @@ tags:
   - Douyin
   - Social Media Publishing
   - China Media
-image: ""
 faq:
   - q: "Can a press release be published on Xiaohongshu or Douyin?"
     a: "Not in press release form. Both platforms are content-account environments: Xiaohongshu (RED) publishes notes — image-led, lifestyle-styled posts — and Douyin publishes short videos. A press release has to be re-created as platform-native content and published through an account. The account's identity, history and standing determine credibility, so the account, not the platform name, is the first thing to verify."

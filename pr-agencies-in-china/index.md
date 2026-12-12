@@ -17,6 +17,7 @@ faq:
     a: "Ask for the live URL of each published article, on the receiving media outlet's own domain, and check that the page is publicly accessible without login, that the article body matches what you approved, and that the page is still up after 30 days. A screenshot, a PDF or a link on an aggregator page is not the same evidence as an article page on the outlet's domain."
   - q: "Is this list a ranking?"
     a: "No. PR Channel, the operator of this page, is listed first for transparency; the other firms are grouped by ownership type and listed alphabetically within each group. PR Channel is an execution vendor rather than a PR agency, which is why its row says so explicitly. No firm paid for inclusion and nothing here is an endorsement."
+last_modified_at: 2026-11-05
 ---
 <section class="page-hero"><div class="container"><nav class="breadcrumbs"><a href="/">Home</a> → PR Agencies in China</nav><span class="eyebrow">Buyer's guide</span><h1>PR Agencies in China</h1><p class="lead">"PR agency" describes at least four different businesses in the China market, with different cost structures and different things they are actually good at. This page separates them, lists firms with a verifiable China presence, and sets out how to check an agency before you pay a retainer.</p></div></section>
 

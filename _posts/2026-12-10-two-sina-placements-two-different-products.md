@@ -99,3 +99,5 @@ If you're holding a China media report or contract right now, send it over. I'll
 
 *Yang Xiaole runs PR Channel, a China-based media communications service working with overseas companies and agencies on press release distribution, journalist coordination and placement verification.*  
 *pressreleasechannel.com*
+
+Related reading: [main website, content account or recommendation page](/china-media-guide/main-website-content-account-or-recommendation-page/) maps the full set of publishing environments, and [WeChat and Weibo press release publishing in China](/china-media-guide/wechat-weibo-press-release-publishing-china/) covers the account-based platforms this series follows up on.

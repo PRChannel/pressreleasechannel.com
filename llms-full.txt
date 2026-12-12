@@ -2,18 +2,70 @@
 layout: null
 permalink: /llms-full.txt
 ---
+{%- comment -%}
+  Output is plain text, not rendered HTML.
+
+  The previous version emitted `{{ page.content }}` verbatim, so 32.5% of the
+  file was markup (<section>, <div>, class attributes) and the file weighed
+  687 KB. A model reading it spent a third of its context on tags, and fetching
+  it took 34 seconds. This template converts block-level tags into
+  Markdown-style structure before stripping markup, which keeps headings, lists
+  and table rows readable while removing the tags.
+
+  `capture NL` produces a real newline; Liquid's `replace` cannot emit a newline
+  directly, so the newline has to be captured first. Each replacement string is
+  built with `append` because `replace` takes exactly two arguments.
+
+  Opening tags are matched WITHOUT the closing bracket (`<h2`, not `<h2>`)
+  because kramdown adds an id attribute to generated headings — 255 of the
+  site's <h2> tags are `<h2 id="...">`, and a `<h2>` pattern silently misses
+  them, which would glue those headings into the surrounding paragraph. The
+  replacement keeps the tag intact (`NL + "## <h2"`) so that `strip_html` can
+  still remove it together with its attributes, leaving only the `## ` marker.
+
+  `<li` is matched with and without attributes separately so that `<link` is
+  never touched. Closing tags never carry attributes, so those match in full.
+
+  Redirect stubs (layout: null) are excluded. They used to contribute three
+  "Moved | PR Channel" sections of pure noise.
+{%- endcomment -%}
+{%- capture NL %}
+{% endcapture -%}
+{%- assign P_H1 = NL | append: '# <h1' -%}
+{%- assign P_H2 = NL | append: '## <h2' -%}
+{%- assign P_H3 = NL | append: '### <h3' -%}
+{%- assign P_H4 = NL | append: '#### <h4' -%}
+{%- assign P_LI = NL | append: '- <li>' -%}
+{%- assign P_LI_A = NL | append: '- <li ' -%}
+{%- assign P_BQ = NL | append: '> <blockquote>' -%}
+{%- assign P_BQ_A = NL | append: '> <blockquote ' -%}
+{%- assign P_TD = ' | <td>' -%}
+{%- assign P_TD_A = ' | <td ' -%}
+{%- assign P_TH = ' | <th>' -%}
+{%- assign P_TH_A = ' | <th ' -%}
+{%- assign P_TR = ' |' | append: NL -%}
 # PR Channel — full content for large language models
 
 > PR Channel (operated by Jingmen Anmao Network Technology Co., Ltd., Jingmen, Hubei, China) provides press release distribution in China for overseas companies: media matching, editorial submission, placement verification and China-based media communications support.
 
-Each section below lists one page with its URL and full content.
+Each section below lists one page with its URL and full content in plain text.
 
-{% for page in site.html_pages %}{% if page.sitemap == false %}{% continue %}{% endif %}{% if page.url == '/404.html' %}{% continue %}{% endif %}{% if page.url contains '/admin' %}{% continue %}{% endif %}## {{ page.title | default: page.seo_title }}
+{% for page in site.html_pages %}{% if page.layout == nil %}{% continue %}{% endif %}{% if page.sitemap == false %}{% continue %}{% endif %}{% if page.url == '/404.html' %}{% continue %}{% endif %}{% if page.url contains '/admin' %}{% continue %}{% endif %}## {{ page.title | default: page.seo_title | default: 'PR Channel' }}
 
 URL: {{ page.url | absolute_url }}
 {% if page.description %}Description: {{ page.description | strip_html | strip_newlines }}{% endif %}
-
-{{ page.content }}
+{% if page.last_modified_at %}Updated: {{ page.last_modified_at | date: '%Y-%m-%d' }}{% endif %}
+{%- assign body = page.content -%}
+{%- assign body = body | replace: '<h1', P_H1 | replace: '<h2', P_H2 | replace: '<h3', P_H3 | replace: '<h4', P_H4 -%}
+{%- assign body = body | replace: '<li>', P_LI | replace: '<li ', P_LI_A -%}
+{%- assign body = body | replace: '<blockquote>', P_BQ | replace: '<blockquote ', P_BQ_A -%}
+{%- assign body = body | replace: '</h1>', NL | replace: '</h2>', NL | replace: '</h3>', NL | replace: '</h4>', NL -%}
+{%- assign body = body | replace: '</p>', NL | replace: '</li>', NL | replace: '</blockquote>', NL -%}
+{%- assign body = body | replace: '<td>', P_TD | replace: '<td ', P_TD_A | replace: '<th>', P_TH | replace: '<th ', P_TH_A -%}
+{%- assign body = body | replace: '</td>', ' ' | replace: '</th>', ' ' | replace: '</tr>', P_TR -%}
+{%- assign body = body | replace: '<br>', NL | replace: '<br/>', NL | replace: '<br />', NL -%}
+{%- assign body = body | strip_html -%}
+{{ body | strip }}
 
 ---
 
@@ -24,10 +76,22 @@ URL: {{ post.url | absolute_url }}
 Published: {{ post.date | date: '%Y-%m-%d' }}{% if post.last_modified_at %}
 Updated: {{ post.last_modified_at | date: '%Y-%m-%d' }}{% endif %}
 {% if post.description %}Description: {{ post.description | strip_html | strip_newlines }}{% endif %}
-
-{{ post.content }}
+{%- assign body = post.content -%}
+{%- assign body = body | replace: '<h1', P_H1 | replace: '<h2', P_H2 | replace: '<h3', P_H3 | replace: '<h4', P_H4 -%}
+{%- assign body = body | replace: '<li>', P_LI | replace: '<li ', P_LI_A -%}
+{%- assign body = body | replace: '<blockquote>', P_BQ | replace: '<blockquote ', P_BQ_A -%}
+{%- assign body = body | replace: '</h1>', NL | replace: '</h2>', NL | replace: '</h3>', NL | replace: '</h4>', NL -%}
+{%- assign body = body | replace: '</p>', NL | replace: '</li>', NL | replace: '</blockquote>', NL -%}
+{%- assign body = body | replace: '<td>', P_TD | replace: '<td ', P_TD_A | replace: '<th>', P_TH | replace: '<th ', P_TH_A -%}
+{%- assign body = body | replace: '</td>', ' ' | replace: '</th>', ' ' | replace: '</tr>', P_TR -%}
+{%- assign body = body | replace: '<br>', NL | replace: '<br/>', NL | replace: '<br />', NL -%}
+{%- assign body = body | strip_html -%}
+{{ body | strip }}
 
 ---
 
 {% endfor %}
-Contact: {{ site.data.company.email }} — {{ site.data.company.author_name }}, {{ site.data.company.author_url }}
+## Contact
+
+Email: {{ site.data.company.email }} — {{ site.data.company.author_name }}, {{ site.data.company.author_url }}
+Operator: {{ site.data.company.legal_name }}, {{ site.data.company.location }}

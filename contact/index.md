@@ -3,6 +3,7 @@ layout: default
 title: Contact PR Channel
 description: Contact PR Channel about press release distribution, Chinese media placements, media invitation or journalist coordination in China.
 permalink: /contact/
+last_modified_at: 2026-10-10
 ---
 <section class="page-hero">
   <div class="container">

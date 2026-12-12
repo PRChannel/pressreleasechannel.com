@@ -170,3 +170,5 @@ Before sending a release to Chinese media, check:
 Good distribution starts with a release that editors can understand and evaluate.
 
 The media list cannot compensate for unclear facts.
+
+Related reading: [what happens after a press release is submitted to Chinese media](/china-media-guide/what-happens-after-a-press-release-is-submitted-to-chinese-media/) covers the editorial review this preparation is aimed at, and [how press release distribution works in China](/china-media-guide/how-press-release-distribution-works-in-china/) gives the full workflow.

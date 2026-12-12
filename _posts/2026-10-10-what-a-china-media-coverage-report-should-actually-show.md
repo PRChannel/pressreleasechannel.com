@@ -110,3 +110,5 @@ A China media coverage report should make the campaign more transparent.
 The best report is not necessarily the one with the most rows. It is the one that helps the buyer understand the real publishing results with the least ambiguity.
 
 PR Channel emphasizes live URLs, page types and verification because those details are especially important for overseas companies unfamiliar with the Chinese media environment.
+
+Related reading: [why 200 media pickups may not mean 200 editorial placements](/china-media-guide/why-200-media-pickups-may-not-mean-200-editorial-placements/) explains what a row count hides, and [why overseas companies should check the real publishing URL](/china-media-guide/why-overseas-companies-should-check-the-real-publishing-url/) covers the URL evidence a report should carry.

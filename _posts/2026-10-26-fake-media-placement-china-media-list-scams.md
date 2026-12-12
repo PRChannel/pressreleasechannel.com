@@ -16,7 +16,6 @@ tags:
   - Press Release Distribution
   - China Media
   - Verification
-image: ""
 faq:
   - q: "What is a fake media placement scam in China press release distribution?"
     a: "It is the sale of supposed media coverage that does not match what is delivered. Common forms include fabricated screenshots instead of live URLs, pages on unconnected domains carrying a famous media brand's name, pages that are deleted shortly after delivery, and long media lists padded with free or low-value publishing environments priced as editorial placements."

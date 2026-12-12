@@ -1,7 +1,27 @@
+{%- comment -%}
+  Resolves the social/preview image for a page or post.
+
+  Priority:
+  1. An explicitly set `image` in front matter (a real custom image).
+  2. The first <img> in the rendered body — a real article image beats the
+     generic site default.
+  3. Empty, which lets head.html fall back to /assets/img/og-default.png.
+
+  Why the default has to be excluded here: `_config.yml` sets
+  `image: /assets/img/og-default.png` for every page and post via defaults. That
+  value is indistinguishable from a deliberate choice unless it is filtered out,
+  so without this check every article with a body image would have been given
+  the generic banner instead of its own picture.
+
+  An empty string (`image: ""`) is also treated as unset: it is truthy in Liquid,
+  so it used to suppress the fallback entirely and leave the page with no
+  og:image at all.
+{%- endcomment -%}
 {%- assign resolved_image = '' -%}
 {%- assign item = include.item -%}
-{%- if item.image and item.image != '' and item.image != '/assets/img/og-default.svg' -%}
-  {%- assign resolved_image = item.image -%}
+{%- assign custom_image = item.image | default: '' | strip -%}
+{%- if custom_image != '' and custom_image != '/assets/img/og-default.png' and custom_image != '/assets/img/og-default.svg' -%}
+  {%- assign resolved_image = custom_image -%}
 {%- else -%}
   {%- assign rendered_body = item.content | markdownify -%}
   {%- if rendered_body contains '<img ' -%}
