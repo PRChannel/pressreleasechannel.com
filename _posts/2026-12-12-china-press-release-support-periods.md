@@ -2,7 +2,7 @@
 title: "What Happens When a China Media Placement Goes Offline? Support Periods Explained"
 seo_title: "China Press Release Support Periods: Who Fixes a Dead Placement Link?"
 description: "Published pages in China media can disappear. Here is what a support period should cover, when the clock should start, and what remedy to put in writing before you pay for distribution."
-date: 2026-12-12 20:30:00 +0800
+date: 2026-12-12 08:00:00 +0800
 author: Yang Xiaole
 category: Press Release Distribution
 hub: press-release-distribution

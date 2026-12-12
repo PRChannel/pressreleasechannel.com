@@ -2,7 +2,7 @@
 title: "Why One Press Release Won't Get You an AI Citation"
 seo_title: "AI Citations Come From Consensus, Not a Single Press Release"
 description: "A published article is raw material, not an AI citation. How AI systems build a consensus from multiple consistent sources, three things that actually help, and where the honest boundaries are."
-date: 2026-12-12 20:30:00 +0800
+date: 2026-12-12 08:00:00 +0800
 author: Yang Xiaole
 category: AI & GEO
 hub: search-ai-visibility
