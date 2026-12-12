@@ -114,3 +114,16 @@ layout: default
     </div>
   </div>
 </article>
+
+<script>
+(function(){
+  document.querySelectorAll('.article-content table, .article-content-v3 table').forEach(function(table){
+    if (table.parentElement && table.parentElement.classList.contains('article-table-scroll')) return;
+    var wrap = document.createElement('div');
+    wrap.className = 'article-table-scroll';
+    wrap.setAttribute('tabindex','0');
+    table.parentNode.insertBefore(wrap, table);
+    wrap.appendChild(table);
+  });
+})();
+</script>

@@ -574,6 +574,16 @@ main .article-content li a:hover{
 .article-content-v3 .article-context{margin-top:52px;padding:20px 0;border-top:2px solid #182428;border-bottom:1px solid #dde2e2}
 .article-content-v3 .article-context p{font-size:14px;line-height:1.6}
 
+/* Article body tables (rendered from Markdown) — full grid, readable header, zebra rows */
+.article-content table,.article-content-v3 table{width:100%;border-collapse:collapse;margin:24px 0 30px;font-size:15px;line-height:1.55;color:#2c393e}
+.article-content table th,.article-content table td,.article-content-v3 table th,.article-content-v3 table td{border:1px solid #d9dfdf;padding:11px 14px;text-align:left;vertical-align:top}
+.article-content table thead th,.article-content-v3 table thead th{background:#f1f5f4;color:#1c2b30;font-weight:800;font-size:13px;letter-spacing:.02em}
+.article-content table tbody tr:nth-child(even),.article-content-v3 table tbody tr:nth-child(even){background:#fafbfb}
+.article-content table a,.article-content-v3 table a{color:var(--brand);font-weight:700}
+.article-table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:24px 0 30px}
+.article-table-scroll table{margin:0!important}
+@media(max-width:640px){.article-content table,.article-content-v3 table{font-size:13.5px}.article-content table th,.article-content table td,.article-content-v3 table th,.article-content-v3 table td{padding:9px 10px}}
+
 .article-sidebar-v3{position:sticky;top:92px;display:grid;gap:22px}
 .sidebar-section-v3{border:1px solid #dfe4e4;background:#fff;padding:20px 20px 10px}
 .sidebar-section-v3 h2,.sidebar-note-v3 h2{font-size:20px;letter-spacing:-.025em;margin:0 0 14px;color:#172327}
